@@ -15,7 +15,7 @@ import { NavUser } from "./nav-user";
 const data = {
   info: {
     logo: PlaneIcon,
-    name: "flight-simulator",
+    name: "Симулятор полёта",
   },
   navMain: [
     {
